@@ -1,5 +1,6 @@
 ---
 title: "Archive"
-description: "All the books, papers, courses, and data on this website—listed in reverse-chronological order."
+draft: true # not needed while the site has only papers
+description: "Everything on this site, newest first."
 layout: "archives"
 ---

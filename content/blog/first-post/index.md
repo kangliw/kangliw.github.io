@@ -1,5 +1,6 @@
 ---
 title: "Welcome"
+draft: true # placeholder post, hidden
 date: 2026-04-02
 tags: ["about"]
 author: "Kangli Wang"
